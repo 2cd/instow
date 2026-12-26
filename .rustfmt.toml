@@ -1,0 +1,22 @@
+#!/usr/bin/env -S cargo +nightly fmt -- --config-path
+# Note: Be careful! Some toml tools may reformat `#!` in a shebang as `# !`.
+# ======
+# Usage:
+#   - Some Unix-like systems:  ./.rustfmt.toml
+#   - Others:                  cargo +nightly fmt
+#
+# Depends: cargo-fmt
+# Alpine depends: coreutils-env
+# ======
+tab_spaces = 2
+max_width = 85
+single_line_if_else_max_width = 77
+chain_width = 32
+use_field_init_shorthand = true
+#
+format_code_in_doc_comments = true
+wrap_comments = true
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+format_macro_matchers = true
+condense_wildcard_suffixes = true

@@ -1,0 +1,31 @@
+# deny list
+/*
+target/
+_tmp/
+_tmp.*
+_tmp_*
+
+.directory/
+.thumbnails*
+.DS_Store
+._.DS_Store
+desktop.ini
+Thumbs.db*
+# Thumbs.db:encryptable
+
+# allow list
+!/src
+!/build.rs
+!/.rustfmt.toml
+!/rust-toolchain.toml
+!/.cargo
+!/Cargo.toml
+!/Cargo.lock
+!/License*
+!/docs
+!/tests
+!/examples
+!/.git*
+# !/Readme*.md
+# !/crates
+# !/misc

@@ -1,0 +1,31 @@
+#!/usr/bin/env -S cargo --manifest-path
+[package]
+name = "instow"
+version = "0.0.0-alpha.0"
+edition = "2024"
+license = "Apache-2.0"
+# readme = "docs/Readme.md"
+exclude = ["/.github/"]
+repository = "https://github.com/2cd/instow"
+# categories = []
+description = "install apps + stow (manage symlinks and NTFS junctions)"
+
+# [dependencies]
+[package.metadata.docs.rs]
+# all-features = true
+targets = []
+# rustdoc-args = ["--cfg", "__unstable_doc"]
+
+[profile.release]
+strip = true
+panic = "abort"
+
+[profile.thin]
+inherits = "release"
+lto = "thin"
+opt-level = "s"
+
+[profile.lto]
+inherits = "release"
+lto = "fat"
+opt-level = "z"
